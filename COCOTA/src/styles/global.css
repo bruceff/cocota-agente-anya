@@ -1,1 +1,22 @@
+:root {
+  --bg-primary: #08070d;
+  --bg-secondary: #0e0c16;
+  --bg-card: #13101e;
 
+  --purple-primary: #a970ff;
+  --purple-secondary: #7544cf;
+  --blue-primary: #6d9bff;
+
+  --text-primary: #f5f1ff;
+  --text-secondary: #9690a5;
+  --text-muted: #5e586b;
+
+  --border-color: rgba(255,255,255,0.07);
+
+  --success: #62e6aa;
+
+  --sidebar-width: 250px;
+  --header-height: 72px;
+
+  --radius: 14px;
+}
