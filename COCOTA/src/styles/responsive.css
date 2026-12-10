@@ -1,1 +1,35 @@
+@media (max-width: 900px) {
+  :root {
+    --sidebar-width: 210px;
+  }
 
+  .page-content {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    display: none;
+  }
+
+  .page-content {
+    padding: 20px 15px;
+  }
+
+  .top-header {
+    padding: 0 15px;
+  }
+
+  .header-status {
+    display: none;
+  }
+
+  .suggestions {
+    flex-direction: column;
+  }
+
+  .suggestion-card {
+    width: 100%;
+  }
+}
